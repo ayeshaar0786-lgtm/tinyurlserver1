@@ -18,6 +18,7 @@
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^9.2.1",
     "nodemon": "^3.1.10",
-    "p2pcrypt": "^1.0.0"
+    "p2pcrypt": "^1.0.0",
+    "redis": "^6.4.0"
   }
 }
